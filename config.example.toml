@@ -1,0 +1,10 @@
+# Copy to ~/.jarvis/config.toml. Every key can also be set as JARVIS_<KEY> in the environment.
+user_name = "there"
+model = "claude-opus-5-5"
+effort = "low"            # low | medium | high | xhigh | max
+max_tool_rounds = 8
+voice_enabled = false
+speech_rate = 175
+require_confirmation = true
+web_host = "127.0.0.1"
+web_port = 8765
