@@ -50,7 +50,7 @@ jarvis › Toronto, Canada: overcast, 5.3°C (feels -0.1°C), humidity 75%, wind
 | Safe calculator | Evaluates math by walking the AST, never with `eval`. Blocks code injection and expressions too large to compute |
 | Voice | Speech-to-text (SpeechRecognition) and text-to-speech (pyttsx3, then `spd-say`/`espeak`/`say`), with wake-word detection. Falls back to text if no microphone is found |
 | Web UI | Local chat page built only on the standard library. Shows which tools ran, supports browser speech input and output, pops up reminders, and has an "allow actions" switch |
-| Quality | 80 tests, ruff lint and format, GitHub Actions CI on Python 3.11 to 3.13 |
+| Quality | 81 tests, ruff lint and format, GitHub Actions CI on Python 3.11 to 3.13 |
 
 ## Architecture
 
@@ -229,7 +229,7 @@ list. Recall compares the query with each memory's text and tags. Rare words lik
 ## Testing
 
 ```bash
-pytest            # 80 tests, ~3 s, no network or API key needed
+pytest            # 81 tests, ~3 s, no network or API key needed
 ruff check src tests && ruff format --check src tests
 ```
 
