@@ -34,7 +34,7 @@ jarvis › Toronto, Canada: overcast, 5.3°C (feels -0.1°C), humidity 75%, wind
   Haris, Govt. Graduate College of Science, Faisalabad, supervised by Shehroz Anwar).
   It was a keyword-based voice assistant built from an online tutorial. The original
   GitHub account was later deleted.
-- **2025:** the original code was uploaded again to a new account: [JarvisAI-YouTube-main](https://github.com/usamashoukatcs/JarvisAI-YouTube-main).
+- **2025:** the original code was uploaded again to a new account. It is now kept privately.
 - **2026:** this repository is a full rebuild with a new design, which this README
   describes.
 
